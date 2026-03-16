@@ -1,0 +1,167 @@
+[
+	{
+		"inputs": [
+			{
+				"internalType": "uint256",
+				"name": "",
+				"type": "uint256"
+			}
+		],
+		"name": "devices",
+		"outputs": [
+			{
+				"internalType": "string",
+				"name": "brand",
+				"type": "string"
+			},
+			{
+				"internalType": "string",
+				"name": "model",
+				"type": "string"
+			},
+			{
+				"internalType": "string",
+				"name": "workingCondition",
+				"type": "string"
+			},
+			{
+				"internalType": "uint256",
+				"name": "physicalScore",
+				"type": "uint256"
+			},
+			{
+				"internalType": "uint256",
+				"name": "damageScore",
+				"type": "uint256"
+			},
+			{
+				"internalType": "uint256",
+				"name": "refurbishValue",
+				"type": "uint256"
+			},
+			{
+				"internalType": "string",
+				"name": "recommendation",
+				"type": "string"
+			},
+			{
+				"internalType": "uint256",
+				"name": "timestamp",
+				"type": "uint256"
+			}
+		],
+		"stateMutability": "view",
+		"type": "function"
+	},
+	{
+		"inputs": [],
+		"name": "getAllDevices",
+		"outputs": [
+			{
+				"components": [
+					{
+						"internalType": "string",
+						"name": "brand",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "model",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "workingCondition",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "physicalScore",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "damageScore",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "refurbishValue",
+						"type": "uint256"
+					},
+					{
+						"internalType": "string",
+						"name": "recommendation",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "timestamp",
+						"type": "uint256"
+					}
+				],
+				"internalType": "struct DeviceStore.Device[]",
+				"name": "",
+				"type": "tuple[]"
+			}
+		],
+		"stateMutability": "view",
+		"type": "function"
+	},
+	{
+		"inputs": [],
+		"name": "getDeviceCount",
+		"outputs": [
+			{
+				"internalType": "uint256",
+				"name": "",
+				"type": "uint256"
+			}
+		],
+		"stateMutability": "view",
+		"type": "function"
+	},
+	{
+		"inputs": [
+			{
+				"internalType": "string",
+				"name": "_brand",
+				"type": "string"
+			},
+			{
+				"internalType": "string",
+				"name": "_model",
+				"type": "string"
+			},
+			{
+				"internalType": "string",
+				"name": "_workingCondition",
+				"type": "string"
+			},
+			{
+				"internalType": "uint256",
+				"name": "_physicalScore",
+				"type": "uint256"
+			},
+			{
+				"internalType": "uint256",
+				"name": "_damageScore",
+				"type": "uint256"
+			},
+			{
+				"internalType": "uint256",
+				"name": "_refurbishValue",
+				"type": "uint256"
+			},
+			{
+				"internalType": "string",
+				"name": "_recommendation",
+				"type": "string"
+			}
+		],
+		"name": "storeDevice",
+		"outputs": [],
+		"stateMutability": "nonpayable",
+		"type": "function"
+	}
+]
